@@ -1,6 +1,6 @@
 # WavePitch
 
-Sing a melody (or tap a rhythm with your mouth or hands) and the program converts it into MIDI notes. Before exporting, you can fix mistakes in a basic note editor. Exports MIDI and WAV. The program includes its own synthesizer—no soundfonts needed
+Sing a melody (or tap a rhythm with your mouth or hands) and the program converts it into MIDI notes. Before exporting, you can fix mistakes in a basic note editor. Exports MIDI and WAV. The program includes its own synthesizer, no soundfonts needed
 
 ## Files
 - `app.py` – graphical interface (pure tkinter) and note editor
@@ -27,11 +27,11 @@ Windows: double-click `build_windows.bat`. It does two things:
 1. **Compiles the program:** `dist\WavePitch\WavePitch.exe`. Copy the ENTIRE `dist\WavePitch` folder; nothing is installed. Recordings (`Grabaciones/`), songs (`Canciones/`), and your preferences (`ajustes.json`) are saved next to the .exe, so everything travels with you
 2. **Creates `WavePitch.lnk`** in the same folder as the `.bat` file, without asking, so you can open the program with a double-click. If you move the project folder, run the `.bat` again
 
-**Compilation takes several minutes and the final folder weighs around 3 GB because it includes TensorFlow (used by Basic Pitch).**
+**Compilation takes several minutes and the final folder weighs around 3 GB because it includes TensorFlow (used by Basic Pitch)**
 
 ## About antivirus software
-- Compile it yourself with `--onedir --noupx` (already set in the script). `--onefile` mode and UPX are the main causes of false positives.
-- If Windows Defender still flags something, add the `dist` folder as an exclusion or run the program directly from Python (`python app.py`), which doesn't generate an .exe.
+- Compile it yourself with `--onedir --noupx` (already set in the script). `--onefile` mode and UPX are the main causes of false positives
+- If Windows Defender still flags something, add the `dist` folder as an exclusion or run the program directly from Python (`python app.py`), which doesn't generate an .exe
 - An unsigned .exe is always more suspicious to SmartScreen; this is normal
 
 ## Usage
