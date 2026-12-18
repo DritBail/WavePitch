@@ -21,6 +21,9 @@ You need Python 3.10 or 3.11 (Basic Pitch depends on libraries that do not yet s
 ## Compiling (portable)
 Windows: double-click `build_windows.bat`. It does two things:
 
+**You need to have Python 3.10 or 3.11 installed on your computer to run the compilated version!!!**
+Get it from here >>> https://www.python.org/downloads/release/python-31118/
+
 1. **Compiles the program:** `dist\WavePitch\WavePitch.exe`. Copy the ENTIRE `dist\WavePitch` folder; nothing is installed. Recordings (`Grabaciones/`), songs (`Canciones/`), and your preferences (`ajustes.json`) are saved next to the .exe, so everything travels with you
 2. **Creates `WavePitch.lnk`** in the same folder as the `.bat` file, without asking, so you can open the program with a double-click. If you move the project folder, run the `.bat` again
 
