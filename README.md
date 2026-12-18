@@ -14,7 +14,7 @@ sintetizador, no necesitas soundfonts
 - `acerca_de.json` – versión y datos de contacto de «Acerca de»
 - `build_windows.bat` – compila el programa para Windows y crea un acceso directo
 
-## Probarlo sin compilar
+## Saltar la compilación
 Necesitas Python 3.10 o 3.11 (Basic Pitch depende de librerías que aún no
 soportan versiones más nuevas en todos los casos)
 
