@@ -1,0 +1,6 @@
+basic-pitch
+pretty_midi
+numpy
+scipy
+sounddevice
+librosa
