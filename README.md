@@ -3,23 +3,20 @@
 Sing a melody (or tap a rhythm with your mouth or hands) and the program converts it into MIDI notes. Before exporting, you can fix mistakes in a basic note editor. Exports MIDI and WAV. The program includes its own synthesizer, no soundfonts needed
 
 ## Files
-- `app.py` – graphical interface (pure tkinter) and note editor
+- `app.py` – graphical interface and note editor
 - `motor.py` – recording, Basic Pitch, percussion detection, and MIDI generation
 - `sintetizador.py` – generates preview audio (numpy only)
 - `i18n.py` – language system
 - `idiomas/` – one `.json` file per language (`es.json` is the base)
-- `acerca_de.json` – version and contact info for "About"
 - `build_windows.bat` – compiles the program for Windows and creates a shortcut
 
 ## Skipping compilation
 You need Python 3.10 or 3.11 (Basic Pitch depends on libraries that do not yet support newer versions in all cases)
 
     python -m venv .venv
-    .venv\Scripts\activate          (Linux/Mac: source .venv/bin/activate)
+    .venv\Scripts\activate
     pip install -r requirements.txt
     python app.py
-
-On Linux, you also need `libportaudio2` and `python3-tk`
 
 ## Compiling (portable)
 Windows: double-click `build_windows.bat`. It does two things:
